@@ -1,0 +1,39 @@
+{
+  "tasks": [
+    {
+      "id": "d0a7",
+      "title": "efwre",
+      "completed": true
+    },
+    {
+      "id": "c325",
+      "title": "hey hi",
+      "completed": false
+    },
+    {
+      "id": "7b66",
+      "title": "beautiful",
+      "completed": false
+    }
+  ],
+  "users": [
+    {
+      "id": "cf57",
+      "name": "Devi",
+      "email": "devi.sd008@gmail.com",
+      "password": "qwerty"
+    },
+    {
+      "id": "0b0a",
+      "name": "one",
+      "email": "one@gmail.com",
+      "password": "one"
+    },
+    {
+      "id": "a260",
+      "name": "dev",
+      "email": "devi.sd008@gmail.com",
+      "password": "devi"
+    }
+  ]
+}
