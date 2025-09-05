@@ -3,6 +3,8 @@
 Simple Task Manager app built with **React + Vite + Tailwind CSS + JSON Server**.  
 Users can Register/Login, manage tasks (CRUD), and filter by Completed/Pending.
 
+Visit live at : https://devishanmugam18.github.io/Task-Manager/
+
 ---
 
 ## Setup
